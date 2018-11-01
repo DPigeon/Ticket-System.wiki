@@ -9,7 +9,13 @@ Once the program is ran, an interface opens with options.
 
 If you click on "Search Shows", it will show you all the shows.
 
-![2](https://user-images.githubusercontent.com/37888675/46185505-1c4e7c00-c2a8-11e8-9915-40f5d6c714a3.png)
+![untitled](https://user-images.githubusercontent.com/37888675/47876299-5226d900-ddef-11e8-9ee3-f4a0554e01ac.png)
 Confirm the show and choose your seat.
 
-![3](https://user-images.githubusercontent.com/37888675/46185171-e230aa80-c2a6-11e8-8281-c893ceb842ec.png)
+![untitled2](https://user-images.githubusercontent.com/37888675/47876297-518e4280-ddef-11e8-8673-bbec2af726b6.png)
+
+Then, you re redirected to the payment page.
+
+![untitled3](https://user-images.githubusercontent.com/37888675/47876298-5226d900-ddef-11e8-867a-b8dc7d92eaa1.png)
+
+
