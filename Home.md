@@ -1,4 +1,5 @@
 Welcome to the Xenaticy's Ticket System. This program searches for shows and gets the date, price, location and time. After, you can choose your seat or simply choose general admission (GA). 
+This program was made using Qt Creator with C++ and QMake.
 
 # <a id="#running">Running The Program</a>
 
