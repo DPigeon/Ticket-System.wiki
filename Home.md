@@ -14,7 +14,7 @@ Confirm the show and choose your seat.
 
 ![untitled2](https://user-images.githubusercontent.com/37888675/47876297-518e4280-ddef-11e8-8673-bbec2af726b6.png)
 
-Then, you re redirected to the payment page.
+Then, you're redirected to the payment page.
 
 ![untitled3](https://user-images.githubusercontent.com/37888675/47876298-5226d900-ddef-11e8-867a-b8dc7d92eaa1.png)
 
